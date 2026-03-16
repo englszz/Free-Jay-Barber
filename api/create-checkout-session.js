@@ -31,8 +31,8 @@ export default async function handler(req, res) {
         quantity: 1
       }
     ],
-    success_url: "https://free-jay-barber-c0zldt94s-englszzs-projects.vercel.app/success.html",
-    cancel_url: "https://free-jay-barber-c0zldt94s-englszzs-projects.vercel.app/"
+    success_url: "https://free-jay-barber.vercel.app/success.html",
+    cancel_url: "https://free-jay-barber.vercel.app/"
   });
 
   res.json({ url: session.url });
